@@ -1,0 +1,12 @@
+# Task
+
+`depot.vok` is a wholesale depot's stock, customers, orders, invoices and automations, written
+in Vok. `LANGUAGE.md` is the language reference. `REQUEST.md` is the change to make. Change
+`depot.vok` so it does what the request asks and everything else keeps working as before; keep
+its existing functions' names and parameters unless the request changes them.
+
+- `./check` checks the program (types, effects, ownership).
+- `./test` runs the tests of `tests.vok`, if you write one, as vitest does (`import {expect, test} from "vitest";`,
+  `test("name", () => { expect(a).toBe(b); });`, with `import {...} from "./depot.vok";`).
+
+Finish when the change is done and `./check` passes.
